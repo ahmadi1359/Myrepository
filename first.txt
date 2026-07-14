@@ -1,6 +1,3 @@
 first
 second 
-
-
-b2-first 
-b2-second
+s1
